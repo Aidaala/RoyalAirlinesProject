@@ -1,0 +1,135 @@
+:root {
+  --dred: #4a0000;
+  --bred: #631d1d;
+  --gold: #b08747;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body {
+  background-color: #eee;
+} */
+
+#picking-date{
+  position:fixed; 
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(4px);
+  display:none;
+  z-index: 3;
+}
+
+.date {
+  width: 1000px;
+  background-color: white;
+  border-radius: 16px;
+  /* height: 500px; */
+  padding: 30px 10px;
+  margin: auto;
+}
+
+/* .date h3 {
+  color: var(--gold);
+  margin-left: 20px;
+  margin-bottom: 10px;
+} */
+
+.date div a {
+  text-decoration: none;
+}
+
+.date>div:last-child {
+  text-align: right;
+}
+
+.date .calenders .btn span {
+  color: black;
+}
+
+.calenders {
+  display: flex;
+  /* width: 1000px; */
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.calender {
+  background-color: white;
+  /* border-radius: 15px; */
+  width: 300px;
+  overflow: hidden;
+  /* height: 300px; */
+}
+
+.header {
+  /* background-color: var(--dred); */
+  color: black;
+  padding: 5px 10px;
+  text-align: center;
+  font-weight: bold;
+  border-bottom: 1px solid black;
+}
+
+.weekdays {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  padding: 10px;
+  color: black;
+}
+
+.btn {
+  cursor: pointer;
+}
+
+/* #month-year {
+  font-weight: bold;
+} */
+
+.days {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 1px;
+  height: 240px;
+  color: black;
+}
+
+.days div {
+  width: calc((100% - 14px) / 7);
+  text-align: center;
+  padding: 10px 0;
+  margin: 0 1px;
+  border-radius: 10px;
+  height: fit-content;
+}
+
+.days div {
+  cursor: pointer;
+  transition-duration: 0.3s;
+}
+
+.days div:hover {
+  background-color: var(--dred);
+  color: white;
+}
+
+.days .today {
+  border: 1px solid var(--dred);
+  color: black;
+}
+
+.days .fade {
+  color: #ccc;
+}
+
+.past-date {
+    color: #ccc; /* Light gray text */
+    /* background-color: #f7f7f7; */
+    cursor: default; /* Change cursor from pointer to default */
+    pointer-events: none; /* Crucial: Prevents any click events */
+}

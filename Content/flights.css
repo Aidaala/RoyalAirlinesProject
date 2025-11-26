@@ -1,0 +1,313 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --dred: #4a0000;
+  --bred: #631d1d;
+  --gold: #b08747;
+  --grey: #faf9f8;
+}
+
+.left-box {
+  width: 1150px;
+}
+
+.banner {
+  display: flex;
+  /* width: 1100px; */
+  padding: 15px;
+  align-items: center;
+  /* margin-left: -100px; */
+  /* margin-bottom: 20px; */
+  /* padding-top: 0;
+  padding-bottom: 0; */
+}
+
+/* .banner section:nth-of-type(2) {
+  border-left: 1px solid var(--gold);
+  border-right: 1px solid var(--gold);
+} */
+
+/* .banner section:nth-of-type(2) {
+  margin-left: 6px;
+}
+
+.banner section:nth-of-type(3) {
+  margin-right: -3px;
+} */
+
+.banner section:first-of-type {
+  width: calc(100% - 19% * 2);
+  display: flex;
+  justify-content: space-between;
+  margin-right: 10px;
+  align-items: center;
+}
+
+.banner section div {
+  display: flex;
+  border-radius: 25px;
+  border: 1px solid black;
+  padding: 3px 5px 3px 7px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.banner section:not(:first-of-type) {
+  width: 19%;
+  text-align: center;
+}
+
+.banner section p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.flight-dates {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.flight-dates span:hover {
+  cursor: pointer;
+}
+
+.selected {
+  background-color: var(--bred);
+  color: white;
+  /* font-weight: bold; */
+  padding: 10px;
+  border-radius: 15px;
+}
+
+.economy,
+.business {
+  width: 19%;
+}
+
+.tail,
+.economy,
+.business,
+.banner section:nth-of-type(2),
+.banner section:nth-of-type(3) {
+  border-left: 1px solid #cfcfcf;
+}
+
+.tail {
+  width: 23%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.tail img {
+  width: 30px;
+}
+
+.details {
+  width: calc(100% - 19% * 2 - 23%);
+  padding: 10px 20px;
+}
+
+.details .first-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flights-info {
+  background-color: white;
+  border-radius: 15px;
+  display: flex;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.details .first-row span {
+  font-size: 20px;
+  transform: rotateZ(90deg);
+  color: var(--dred);
+  position: relative;
+}
+
+.details .first-row span::before,
+.details .first-row span::after {
+  content: "";
+  height: 60px;
+  border-left: 1px dashed var(--dred);
+  /* transform: rotateZ(-90deg); */
+  position: absolute;
+}
+
+.details .first-row span::after {
+  top: -72px;
+  right: 9px;
+}
+
+.details .first-row span::before {
+  bottom: -70px;
+  left: 9px;
+}
+
+.details .first-row .time {
+  font-size: 24px;
+  font-weight: bold;
+  position: relative;
+  /* width: min-content; */
+}
+
+.details .first-row .time:first-of-type::after,
+.details .first-row .time:last-of-type::before,
+.details .time.overnight::after {
+  position: absolute;
+  top: 3px;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.details .first-row .time:first-of-type::after {
+  content: "IST";
+  right: -23px;
+}
+
+.details .first-row .time:last-of-type::before {
+  content: "AUH";
+  left: -30px;
+}
+
+.details .time.overnight::after{
+  content: "+1";
+  right: -15px;
+}
+
+.details .first-row div {
+  position: relative;
+}
+
+.details .first-row div p {
+  position: absolute;
+  width: 130px;
+  left: -45px;
+}
+
+.details>div {
+  margin-top: 7px;
+}
+
+.details>div span {
+  font-size: 20px;
+}
+
+.flight-class {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+  /* color: whitesmoke; */
+}
+
+.flight-class>p {
+  /* font-weight: bold; */
+  font-size: 20px;
+}
+
+.flight-class div {
+  margin-top: 10px;
+}
+
+.economy span {
+  color: var(--dred);
+}
+.business span {
+  color: var(--gold);
+}
+
+/* .economy {
+  background-color: #4a00001c;
+  background-color: #631d1d;
+  background-color: var(--dred);
+}
+
+.business {
+  background-color: #b0884723;
+  background-color: var(--gold);
+} */
+
+.class-flight {
+  display: flex;
+  /* gap: 220px; */
+  padding: 20px;
+  background-color: white;
+  border-radius: 15px;
+  margin-top: 10px;
+  justify-content: space-between;
+}
+
+.class-flight div div {
+  display: flex;
+  align-items: center;
+}
+
+.class-flight>div:last-child {
+  align-self: center;
+}
+
+.class-flight button {
+  border: 1px solid var(--dred);
+  border-radius: 20px;
+  background-color: var(--dred);
+  padding: 5px 15px;
+  height: fit-content;
+  font-size: 20px;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  /* margin-left: 100px; */
+}
+
+.economy-flight .upgrade,
+.business-flight button {
+  border: 1px solid var(--gold);
+  background-color: var(--gold);
+}
+
+.class-flight button:hover {
+  cursor: pointer;
+}
+
+.economy-flight div div span {
+  color: var(--dred);
+}
+.business-flight div div span {
+  color: var(--gold);
+}
+.business-flight .downgrade {
+  visibility: hidden;
+}
+
+/* .economy-flight {
+  position: relative;
+}
+
+.economy-flight::before {
+  height: 10px;
+  width: 19%;
+  position: absolute;
+  right: 19%;
+  top: -10px;
+  background-color: green;
+  z-index: 3;
+} */
+
+.hide {
+  display: none;
+}
+
+.view:hover {
+  cursor: pointer;
+}

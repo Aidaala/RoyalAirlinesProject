@@ -1,0 +1,367 @@
+:root {
+  --dred: #4a0000;
+  --bred: #631d1d;
+  --gold: #b08747;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Boogaloo", sans-serif;
+
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto 200px;
+  grid-template-columns: 150px auto;
+  grid-template-areas: "nav section" "nav footer";
+}
+
+nav {
+  grid-area: nav;
+}
+
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 1000px;
+}
+
+main {
+  background-color: var(--dred);
+  grid-area: section;
+  background-size: cover;
+  background-position: center;
+  color: rgb(255, 255, 255);
+  position: relative;
+}
+
+/*cover*/
+.cover {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  z-index: 0;
+  /* transition-timing-function: ease-in-out; */
+}
+
+.cover img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: none;
+}
+
+.cover img.active {
+  display: block;
+}
+
+.cover p {
+  margin-left: 30px;
+  text-shadow: 1px 1px 3px black;
+  z-index: 30;
+  font-size: 70px;
+}
+
+/*login*/
+.login {
+  position: absolute;
+  right: 40px;
+  top: 17px;
+  z-index: 2;
+}
+
+.login .tooltip {
+  content: "Login or Sign up";
+  padding: 10px;
+  border-radius: 10px;
+  color: var(--dred);
+  background-color: white;
+  display: none;
+  position: absolute;
+  top: 39px;
+  right: -10px;
+  width: max-content;
+  opacity: 0.7;
+}
+
+.login .box {
+  background-color: white;
+  opacity: 0.7;
+  width: 30px;
+  height: 30px;
+  border-radius: 15px;
+}
+
+.login .tooltip::before {
+  content: "";
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent transparent #faf9f8 transparent;
+  position: absolute;
+  top: -16px;
+  right: 15px;
+  display: none;
+}
+
+.login .box:hover {
+  cursor: pointer;
+}
+
+.login .box:hover+.tooltip,
+.login .box:hover+.tooltip::before {
+  display: block;
+}
+
+.login .material-symbols-outlined {
+  font-size: 30px;
+  color: var(--dred);
+}
+
+/*Booking box*/
+.booking-box {
+  position: relative;
+}
+
+.booking-box .search-box {
+  width: 1000px;
+  height: 150px;
+  border-radius: 10px;
+  background-color: white;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: -75px;
+}
+
+.booking-box .search-box .input-group {
+  width: 400px;
+  height: 70px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #faf9f8;
+  border: 1px solid #e9e7e6;
+  display: flex;
+  align-items: center;
+}
+
+.booking-box .trip-options {
+  background-color: white;
+  width: 330px;
+  padding: 5px;
+  border-radius: 20px;
+  left: 50px;
+  position: absolute;
+  top: -20px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #e9e7e6;
+}
+
+.booking-box .trip-options span:hover {
+  cursor: pointer;
+}
+
+.trip-options span {
+  color: var(--dred);
+  padding: 7px 20px;
+  border-radius: 50px;
+}
+
+span.checked {
+  background-color: var(--dred);
+  color: white;
+}
+
+.input-group .label {
+  color: var(--dred);
+  font-weight: bold;
+  font-size: 15pt;
+}
+
+.input-group svg {
+  margin-right: 10px;
+}
+
+/* BEST FARES */
+
+.best-fares {
+  text-align: left;
+  padding: 60px 0;
+}
+
+.best-fares h2 {
+  font-size: 40px;
+  color: white;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.best-fares h2 span {
+  color: var(--gold);
+}
+
+.best-fares p {
+  color: white;
+  margin-bottom: 40px;
+}
+
+.fare-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.fare-cards div {
+  position: relative;
+}
+
+.fare-cards .location {
+  font-size: 30px;
+  position: absolute;
+  /* bottom: 10px; */
+  /* background-color: rgba(255, 255, 255, 0.219); */
+  width: 100%;
+  padding-left: 10px;
+  /* color: var(--gold); */
+}
+
+.fare-cards img {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px, black;
+}
+
+.fare-cards img:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 8px 20px black;
+}
+
+/* EXPERIENCE */
+
+.discover {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 0;
+  gap: 50px;
+}
+
+.discover h2 {
+  font-size: 44px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.discover h2 span {
+  color: var(--gold);
+}
+
+.discover p {
+  color: white;
+  width: 400px;
+  line-height: 1.6;
+}
+
+.disc-images {
+  display: flex;
+  gap: 25px;
+}
+
+.disc-images img {
+  width: 270px;
+  height: 350px;
+  object-fit: cover;
+  transition: transform .3s ease;
+  border-top-left-radius: 75px 100px;
+  border-bottom-right-radius: 75px 100px;
+}
+
+.disc-images img:hover {
+  transform: translateY(-10px);
+}
+
+/* win box */
+.win {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--bred);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 250px auto;
+}
+
+.win img {
+  border-top-left-radius: 50px 100px;
+}
+
+.win .left {
+  color: white;
+  padding: 10px;
+  font-family: sans-serif;
+}
+
+.win a {
+  text-decoration: none;
+  color: white;
+  position: relative;
+}
+
+.win p:first-child {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.win a::after {
+  content: "";
+  width: 0px;
+  position: absolute;
+  background-color: var(--gold);
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  transition-duration: 0.3s;
+}
+
+.win a:hover::after {
+  width: 73px;
+}
+
+/*footer*/
+footer {
+  grid-area: footer;
+}
+
+/*display*/
+.hide {
+  display: none;
+}
+
+/* .show {
+  display: block;
+} */
+
+.reveal {
+    opacity: 0;
+    transition: opacity 0.7s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0px);
+}

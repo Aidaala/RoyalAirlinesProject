@@ -1,0 +1,254 @@
+.airportPopup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 20;
+}
+
+.airportPopupContent {
+  margin-top: 80px;
+  background: white;
+  color: black;
+  border-radius: 16px;
+  width: 1000px;
+  max-height: 500px;
+  overflow-y: auto;
+  padding: 30px 40px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+.airportPopupContent h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dred);
+  margin-bottom: 20px;
+}
+
+.airport-section h3 {
+  color: #111;
+  font-weight: 600;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.airport-group li {
+  background: whitesmoke;
+  border: 1px solid white;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  transition: 0.2s;
+}
+
+.airport-group li:hover {
+  background: var(--gold);
+}
+
+.airport-code {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.airport-code.new {
+  border-color: var(--dred);
+  color: var(--gold);
+}
+
+.closeBtn {
+  display: block;
+  margin: 20px auto;
+  margin-left: 450px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.closeBtn:hover {
+  background: var(--gold);
+}
+
+
+/* passenger */
+
+#passengerPopup{
+  position:fixed; 
+  inset:0;
+  background: rgba(0,0,0,0.5);
+  display:none;
+  align-items:flex-start;
+  justify-content:center;
+}
+
+.popup-content.passengers{
+  margin-top:120px;
+  width:1100px;                 
+  background:white;
+  border-radius:18px;
+  border:2px solid var(--gold);
+  padding:22px 24px;
+  max-height:500px;
+  overflow:auto;
+}
+
+.passengers-header{
+  display:flex; 
+  justify-content:space-between;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:8px; 
+  margin-bottom:18px;
+}
+.passengers-header h2{ 
+    color:var(--dred); 
+}
+.p-close-x{
+  background:transparent; 
+  border:none; 
+  font-size:28px;
+  cursor:pointer; 
+  color:#111;
+}
+
+.passengers-inner{
+  display:grid;
+  grid-template-columns: 1fr 380px;   
+  gap:24px;
+}
+
+.p-row{
+  display:flex; 
+  justify-content:space-between;
+  background:whitesmoke;
+  padding:14px 16px;
+  margin:12px 0;
+  border:1px solid whitesmoke;
+}
+.p-left .p-title{ 
+    font-weight:700; 
+    color:black; 
+}
+.p-left .p-sub{ 
+    font-size:13px; 
+    color:var(--dred); 
+}
+
+.p-btn{
+  width:40px; 
+  height:40px; 
+  border-radius:10px;
+  background:var(--dred); 
+  color:white; 
+  font-size:22px; 
+}
+
+/* white  box -,+ */
+.p-input{
+  width:58px; 
+  height:39px; 
+  text-align:center;
+  border:1px solid white; 
+  font-weight:700; 
+}
+
+/* cabin */
+.p-card{
+  border:1px solid whitesmoke; 
+  border-radius:16px; 
+  padding:14px 16px; 
+  background:white;
+}
+
+/* reward title */
+
+.p-card-title{
+  font-weight:700; 
+  margin-bottom:5px; 
+  color:black;
+}
+
+.p-radio{
+  display:flex; 
+  align-items:center; 
+  gap:10px;
+  color: black;
+  padding:10px 6px; 
+  border-radius:10px; 
+}
+
+.p-field{ 
+    display:flex; 
+    flex-direction:column; 
+}
+.p-text{
+  height:40px; 
+  border:1px solid whitesmoke; 
+  border-radius:10px; 
+  padding:0 12px;
+}
+
+/* toggle */
+.p-toggle{ 
+    display:flex; 
+    align-items:center; 
+    gap:10px; 
+    margin-top:10px; 
+}
+.p-toggle input{ 
+    display:none; 
+}
+.p-toggle-ui{
+  width:46px; 
+  height:26px; 
+  border-radius:26px; 
+  background:var(--dred); 
+  position:relative; 
+  transition:0.2s;
+}
+.p-toggle-ui::after{
+  content:""; 
+  position:absolute; 
+  top:3px; 
+  left:3px; 
+  width:20px; 
+  height:20px; 
+  border-radius:50%;
+  background:white; 
+  transition:0.2s;
+}
+.p-toggle input:checked + .p-toggle-ui{ 
+    background:var(--gold); 
+}
+
+/* open close button */
+.p-toggle input:checked + .p-toggle-ui::after{ 
+    transform:translateX(20px); 
+}
+.p-toggle-label{ 
+    color:black; 
+}
+
+.p-actions{ display:flex; 
+    justify-content:flex-end; 
+    gap:12px; margin-top:18px; }
+    
+.p-back{
+  background:#fff; 
+  color:#0f172a; 
+  border:1px solid #d1d5db;
+  padding:10px 18px; 
+  border-radius:12px;
+}
+.p-continue{
+  background:#b08747; color:#fff; 
+  border:none;
+  padding:10px 22px; border-radius:12px; 
+  font-weight:700;
+}

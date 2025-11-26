@@ -1,0 +1,95 @@
+:root {
+  --dred: #4a0000;
+  --bred: #631d1d;
+  --gold: #b08747;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body {
+  background-color: #eee;
+} */
+
+.top-part {
+  width: 1000px;
+  background: white;
+  border-radius: 16px;
+  margin: 30px auto;
+  padding: 15px;
+  color: black;
+}
+
+.top-part .material-symbols-outlined {
+  color: black;
+}
+
+.top-part>div {
+  padding: 5px 10px 5px 5px;
+  width: 240px;
+  /* border-radius: 16px; */
+}
+
+.top-part>div:first-child,
+.top-part>div:nth-child(2){
+  width: 210px;
+}
+
+.top-part>div:nth-child(3),
+.top-part>div:nth-child(4){
+  width: 250px;
+}
+
+.current {
+  border-bottom: 2px solid var(--gold);
+  /* background-color: #faf9f8; */
+  /* background-color: #ebd7b7ab; */
+  /* color: var(--dred); */
+}
+
+.hidden {
+  visibility: hidden;
+  /* display: none !important; */
+}
+
+.top-part,
+.top-part>div,
+.top-part>div>div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.top-part>div>div {
+  gap: 10px;
+  align-items: center;
+}
+
+.top-part>div>div p:first-child{
+  font-weight: bold;
+}
+
+.top-part>div>div span {
+  border: 1px solid black;
+  border-radius: 50%;
+  padding: 7px;
+  /* font-size: 30px; */
+}
+
+.top-part>div>span {
+  transform: rotateZ(90deg);
+  position: relative;
+}
+
+.top-part>div>span::before {
+  content: "";
+  height: 20px;
+  /* width: 1px; */
+  border-left: 1px dashed black;
+  position: absolute;
+  bottom: -5px;
+  left: 11px;
+}

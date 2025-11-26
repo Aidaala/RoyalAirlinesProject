@@ -1,0 +1,241 @@
+:root {
+    --dred: #4a0000;
+    --bred: #631d1d;
+    --gold: #b08747;
+}
+
+body {
+    margin: 0;
+    background: whitesmoke;
+}
+.logo {
+    height: 30px;
+}
+.booking-nav {
+    background: var(--dred);
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 80px;
+    align-items: center;
+
+}
+
+.booking-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.trip-info {
+    font-size: 15px;
+}
+
+.booking-modify {
+    color: wheat;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profile-icon {
+    font-size: 32px;
+    color: white;
+}
+
+.steps-bar {
+    background: var(--bred);
+    padding: 10px;
+    display: flex;
+    color: white;
+    justify-content: space-evenly;
+}
+
+.step {
+    opacity: 0.5;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.active-step {
+    background: var(--gold);
+    opacity: 1;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.page-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 70px 100px;
+}
+
+.left-box {
+    width: 900px;
+}
+
+.white-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #c9c9c9;
+}
+.alert-box {
+    background: white;
+    border-left: 5px solid var(--gold);
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+input,
+select {
+    width: 900px;
+    padding: 12px;
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.continue-btn {
+    background: var(--gold);
+    border: none;
+    padding: 10px 18px;
+    margin-top: 20px;
+    border-radius: 15px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* SUMMARY CARD */
+.summary-box {
+    width: 350px;
+}
+
+.white-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 14px #cfcfcf;
+}
+.summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.summary-header h3 {
+    font-size: 25px;
+}
+
+.summary-header a {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: bold;
+}
+.flight-summary {
+    padding: 15px 0;
+    border-bottom: 1px solid #cfcfcf;
+}
+
+.flight-summary .date {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.time-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.time-row .time {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.small {
+    font-size: 13px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.guests-row {
+    padding: 15px 0;
+    border-bottom: 1px solid #cfcfcf;
+}
+
+.guests-row h4 {
+    margin: 0 0 5px;
+}
+
+.guests-row p {
+    margin: 0;
+}
+.fare-summary {
+    padding: 15px 0;
+}
+
+.fare-summary h4 {
+    margin: 0 0 10px;
+}
+
+.total {
+    font-size: 17px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+}
+
+.total span {
+    color: black;
+}
+
+
+
+
+.royal-footer {
+    background: var(--bred);
+    color: white;
+    padding: 0px 200px;
+}
+
+.socials {
+    display: flex;
+    margin-top: 10px;
+}
+
+.socials img:hover {
+  cursor: pointer;
+  transform: scale(1.3);
+}
+
+.footer-inner a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-inner a:hover {
+    color: var(--gold);
+}
+
+.copy {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #e8e8e8;
+}
